@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maple Street Bakery</title>
+  <style>
+    :root {
+      --cream: #FBF4E6;
+      --cream-dark: #F3E6CC;
+      --brown: #3B2416;
+      --brown-soft: #6B4A35;
+      --accent: #B5652B;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 32px;
+      border-bottom: 2px solid var(--cream-dark);
+    }
+
+    .est {
+      font-size: 14px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 8vw, 3.4rem);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .intro {
+      color: var(--brown-soft);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    section { padding-top: 40px; }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .menu {
+      list-style: none;
+      display: grid;
+      gap: 16px;
+    }
+
+    .item {
+      background: #FFFDF8;
+      border: 1px solid var(--cream-dark);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .item-name { font-weight: bold; font-size: 1.15rem; }
+
+    .price {
+      font-weight: bold;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .item p {
+      color: var(--brown-soft);
+      font-size: 16px;
+      margin-top: 6px;
+    }
+
+    .hours {
+      list-style: none;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    .hours li {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--cream-dark);
+    }
+
+    .hours li:last-child { border-bottom: none; }
+
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 14px;
+      color: var(--brown-soft);
+    }
+
+    @media (min-width: 640px) {
+      .wrap { padding: 72px 32px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="est">Est. 1998 · Your corner bakery</p>
+      <h1>Maple Street Bakery</h1>
+      <p class="intro">
+        We bake everything fresh each morning with real butter, local flour,
+        and a lot of care. Stop in for a warm treat, a hot coffee, and a
+        friendly hello from your neighbors.
+      </p>
+    </header>
+
+    <section>
+      <h2>Menu Favorites</h2>
+      <ul class="menu">
+        <li class="item">
+          <div class="item-top">
+            <span class="item-name">Maple Pecan Sticky Bun</span>
+            <span class="price">$4.50</span>
+          </div>
+          <p>Soft brioche roll with maple glaze and toasted pecans.</p>
+        </li>
+        <li class="item">
+          <div class="item-top">
+            <span class="item-name">Sourdough Country Loaf</span>
+            <span class="price">$8.00</span>
+          </div>
+          <p>Crisp crust, open crumb, and a slow 24-hour rise.</p>
+        </li>
+        <li class="item">
+          <div class="item-top">
+            <span class="item-name">Brown Butter Chocolate Chip Cookie</span>
+            <span class="price">$3.25</span>
+          </div>
+          <p>Chewy center, golden edges, and a pinch of sea salt.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Hours</h2>
+      <ul class="hours">
+        <li><span>Monday</span><span>Closed</span></li>
+        <li><span>Tuesday – Friday</span><span>7 am – 5 pm</span></li>
+        <li><span>Saturday</span><span>7 am – 3 pm</span></li>
+        <li><span>Sunday</span><span>8 am – 1 pm</span></li>
+      </ul>
+    </section>
+
+    <footer>
+      123 Maple Street · Come hungry, leave happy.
+    </footer>
+  </div>
+</body>
+</html>
